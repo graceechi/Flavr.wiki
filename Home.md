@@ -1,6 +1,6 @@
 # Welcome to the Flavr wiki!
 
-Flavr, inspired by <a href="https://flickr.com/" target="_blank">Flickr</a>, is a platform where foodies can share their food photography and explorations. 
+Flavr, inspired by <a href="https://flickr.com/" target="_blank">Flickr</a>, is a platform where foodies can share their food photography and interests. 
 
 ## [Database Schema](https://github.com/graceechi/Flavr/wiki/Database-Schema)
 
