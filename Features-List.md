@@ -1,5 +1,5 @@
 # Flavr
-coming soon...
+Flavr, inspired by <a href="https://flickr.com/" target="_blank">Flickr</a>, is a platform where foodies can share their food photography and interests. 
 
 ## 1. User Authentication
 * Users can sign up, log in, and log out
