@@ -1,4 +1,4 @@
-![Flavr-db](https://user-images.githubusercontent.com/90019010/170778371-1f2061f3-bfd2-4a5d-98d3-09419d5ee9e2.png)
+![Flavr-db](https://user-images.githubusercontent.com/90019010/170780559-a598ee60-deb7-4252-a182-3fd7448f63c2.png)
 
 ### `Users`
 
@@ -18,6 +18,7 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, fk |
 | imageUrl | string | not null |
+| caption | string | |
 | favesCount | integer | not null, default 0 |
 | created_at | timestamp | not null |
 | updatedAt | timestamp | not null |
@@ -31,7 +32,7 @@
 | id | integer | not null, primary key |
 | userId | integer | not null, fk |
 | photoId | integer | not null, fk |
-| text | string | not null |
+| comment | string | not null |
 | created_at | timestamp | not null |
 | updatedAt | timestamp | not null |
 
